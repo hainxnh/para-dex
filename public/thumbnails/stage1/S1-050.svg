@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 220" width="280" height="220">
+  <rect width="280" height="220" fill="#F4F5F6"/>
+  <line x1="146.1" y1="157.9" x2="72.9" y2="179.8" stroke="#E2E5E8" stroke-width="0.6"/>
+  <line x1="161.3" y1="162.4" x2="88.2" y2="184.4" stroke="#E2E5E8" stroke-width="0.6"/>
+  <line x1="176.6" y1="167.0" x2="103.4" y2="189.0" stroke="#E2E5E8" stroke-width="0.6"/>
+  <line x1="191.8" y1="171.6" x2="118.7" y2="193.6" stroke="#E2E5E8" stroke-width="0.6"/>
+  <line x1="207.1" y1="176.2" x2="133.9" y2="198.1" stroke="#E2E5E8" stroke-width="0.6"/>
+  <line x1="141.5" y1="160.2" x2="199.4" y2="177.5" stroke="#E2E5E8" stroke-width="0.6"/>
+  <line x1="126.3" y1="164.7" x2="184.2" y2="182.1" stroke="#E2E5E8" stroke-width="0.6"/>
+  <line x1="111.0" y1="169.3" x2="169.0" y2="186.7" stroke="#E2E5E8" stroke-width="0.6"/>
+  <line x1="95.8" y1="173.9" x2="153.7" y2="191.3" stroke="#E2E5E8" stroke-width="0.6"/>
+  <line x1="80.6" y1="178.5" x2="138.5" y2="195.8" stroke="#E2E5E8" stroke-width="0.6"/>
+  <polygon points="72.9,178.9 137.0,198.1 124.8,201.8 60.7,182.6" fill="#D7E2EA" opacity="0.85"/>
+  <polygon points="147.6,159.7 201.0,175.7 132.4,196.3 79.0,180.3" fill="#FFFFFF" stroke="#262626" stroke-width="0.9" stroke-dasharray="3,2"/>
+  <polygon points="165.1,167.7 105.7,185.6 105.7,176.7 165.1,158.8" fill="#D9DDE1" stroke="#262626" stroke-width="0.65"/>
+  <polygon points="105.7,185.6 86.7,179.8 86.7,170.9 105.7,176.7" fill="#E9ECEF" stroke="#262626" stroke-width="0.65"/>
+  <polygon points="146.1,153.1 165.1,158.8 105.7,176.7 86.7,170.9" fill="#F8F9FA" stroke="#262626" stroke-width="0.65"/>
+  <polygon points="193.3,176.2 133.9,194.0 133.9,182.6 193.3,164.8" fill="#D9DDE1" stroke="#262626" stroke-width="0.65"/>
+  <polygon points="133.9,194.0 114.9,188.3 114.9,176.9 133.9,182.6" fill="#E9ECEF" stroke="#262626" stroke-width="0.65"/>
+  <polygon points="174.3,159.0 193.3,164.8 133.9,182.6 114.9,176.9" fill="#F8F9FA" stroke="#262626" stroke-width="0.65"/>
+  <polygon points="167.9,165.5 136.2,175.0 136.2,164.8 167.9,155.3" fill="#c99a68" stroke="#262626" stroke-width="0.55" opacity="0.95"/>
+  <polygon points="136.2,175.0 112.1,167.7 112.1,157.6 136.2,164.8" fill="#24516d" stroke="#262626" stroke-width="0.55" opacity="0.95"/>
+  <polygon points="167.4,155.3 136.3,164.7 136.3,154.6 167.4,145.2" fill="#c99a68" stroke="#262626" stroke-width="0.55" opacity="0.95"/>
+  <polygon points="136.3,164.7 112.6,157.6 112.6,147.4 136.3,154.6" fill="#24516d" stroke="#262626" stroke-width="0.55" opacity="0.95"/>
+  <polygon points="166.9,145.2 136.4,154.4 136.4,144.3 166.9,135.1" fill="#c99a68" stroke="#262626" stroke-width="0.55" opacity="0.95"/>
+  <polygon points="136.4,154.4 113.1,147.4 113.1,137.3 136.4,144.3" fill="#24516d" stroke="#262626" stroke-width="0.55" opacity="0.95"/>
+  <polygon points="166.4,135.1 136.4,144.1 136.4,134.0 166.4,125.0" fill="#c99a68" stroke="#262626" stroke-width="0.55" opacity="0.95"/>
+  <polygon points="136.4,144.1 113.6,137.3 113.6,127.1 136.4,134.0" fill="#24516d" stroke="#262626" stroke-width="0.55" opacity="0.95"/>
+  <polygon points="165.9,125.0 136.5,133.8 136.5,123.7 165.9,114.9" fill="#c99a68" stroke="#262626" stroke-width="0.55" opacity="0.95"/>
+  <polygon points="136.5,133.8 114.1,127.1 114.1,117.0 136.5,123.7" fill="#24516d" stroke="#262626" stroke-width="0.55" opacity="0.95"/>
+  <polygon points="165.4,114.9 136.6,123.5 136.6,113.4 165.4,104.7" fill="#c99a68" stroke="#262626" stroke-width="0.55" opacity="0.95"/>
+  <polygon points="136.6,123.5 114.6,116.9 114.6,106.8 136.6,113.4" fill="#24516d" stroke="#262626" stroke-width="0.55" opacity="0.95"/>
+  <polygon points="164.9,104.8 136.6,113.2 136.6,103.1 164.9,94.6" fill="#c99a68" stroke="#262626" stroke-width="0.55" opacity="0.95"/>
+  <polygon points="136.6,113.2 115.1,106.8 115.1,96.6 136.6,103.1" fill="#24516d" stroke="#262626" stroke-width="0.55" opacity="0.95"/>
+  <polygon points="164.4,94.6 136.7,103.0 136.7,92.8 164.4,84.5" fill="#c99a68" stroke="#262626" stroke-width="0.55" opacity="0.95"/>
+  <polygon points="136.7,103.0 115.6,96.6 115.6,86.5 136.7,92.8" fill="#24516d" stroke="#262626" stroke-width="0.55" opacity="0.95"/>
+  <polygon points="163.9,84.5 136.8,92.7 136.8,82.5 163.9,74.4" fill="#c99a68" stroke="#262626" stroke-width="0.55" opacity="0.95"/>
+  <polygon points="136.8,92.7 116.1,86.5 116.1,76.3 136.8,82.5" fill="#24516d" stroke="#262626" stroke-width="0.55" opacity="0.95"/>
+  <polygon points="163.4,74.4 136.8,82.4 136.8,72.2 163.4,64.3" fill="#c99a68" stroke="#262626" stroke-width="0.55" opacity="0.95"/>
+  <polygon points="136.8,82.4 116.6,76.3 116.6,66.2 136.8,72.2" fill="#24516d" stroke="#262626" stroke-width="0.55" opacity="0.95"/>
+  <polygon points="143.2,58.2 163.4,64.3 136.8,72.2 116.6,66.2" fill="#FFFFFF" stroke="#262626" stroke-width="0.7"/>
+  <text x="10" y="18" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#262626">S1-050</text>
+  <rect x="10" y="204" width="11" height="5" fill="#003453"/>
+  <rect x="21" y="204" width="11" height="5" fill="#5A7D95"/>
+  <rect x="32" y="204" width="11" height="5" fill="#E6A15C"/>
+  <rect x="43" y="204" width="11" height="5" fill="#C84B31"/>
+  <text x="10" y="200" font-family="Inter, Arial, sans-serif" font-size="7.5" fill="#5A7D95">SOLAR 1051 kWh/m2</text>
+  <text x="270" y="210" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="8" font-weight="600" fill="#262626">EUI 138.0</text>
+</svg>

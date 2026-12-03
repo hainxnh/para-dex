@@ -1,0 +1,6506 @@
+{
+  "stage": 2,
+  "title": "Stage 2: Facade & Envelope Optimization",
+  "base_massing_id": "S1-066",
+  "base_massing_label": "Chamfered Taper | 30 deg | 2 Sky-Gardens | Stepped Wind-Passage",
+  "site": {
+    "name": "Thu Thiem Riverfront Parcel, Ho Chi Minh City, Viet Nam",
+    "lat": 10.78,
+    "lon": 106.72,
+    "plot_width_m": 70.0,
+    "plot_depth_m": 90.0,
+    "plot_area_m2": 6300.0,
+    "river_azimuth_deg": 245.0,
+    "prevailing_wind_deg": 135.0,
+    "baseline_eui_kwh_m2": 185.0
+  },
+  "recommended_option_id": "S2-094",
+  "summary": {
+    "total_options": 108,
+    "pareto_count": 96,
+    "leed_daylight_pass_count": 61,
+    "qcvn09_pass_count": 51
+  },
+  "options": [
+    {
+      "id": "S2-001",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/30% | Horizontal Fins 0.0m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 55.6,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 63.1,
+        "eui_kwh_m2": 118.9,
+        "eui_reduction_pct": 35.7,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 441.8
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-001.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-002",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/30% | Horizontal Fins 0.0m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 55.6,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 50.3,
+        "eui_kwh_m2": 104.9,
+        "eui_reduction_pct": 43.3,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 452.1
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-002.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-003",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/30% | Horizontal Fins 0.8m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 55.2,
+        "solar_rad_kwh_m2": 868.3,
+        "sda_pct": 59.6,
+        "eui_kwh_m2": 116.1,
+        "eui_reduction_pct": 37.2,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 453.6
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-003.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 934.2,
+          "back_e": 888.5,
+          "left_s": 922.2,
+          "right_n": 701.5
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-004",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/30% | Horizontal Fins 0.8m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 55.2,
+        "solar_rad_kwh_m2": 868.3,
+        "sda_pct": 47.5,
+        "eui_kwh_m2": 103.5,
+        "eui_reduction_pct": 44.1,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 463.9
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-004.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 934.2,
+          "back_e": 888.5,
+          "left_s": 922.2,
+          "right_n": 701.5
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-005",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/30% | Horizontal Fins 1.6m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 54.8,
+        "solar_rad_kwh_m2": 747.9,
+        "sda_pct": 56.2,
+        "eui_kwh_m2": 113.3,
+        "eui_reduction_pct": 38.8,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 465.3
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-005.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 812.8,
+          "back_e": 767.4,
+          "left_s": 753.1,
+          "right_n": 632.1
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-006",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/30% | Horizontal Fins 1.6m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 54.8,
+        "solar_rad_kwh_m2": 747.9,
+        "sda_pct": 44.8,
+        "eui_kwh_m2": 102.0,
+        "eui_reduction_pct": 44.9,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 475.6
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-006.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 812.8,
+          "back_e": 767.4,
+          "left_s": 753.1,
+          "right_n": 632.1
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-007",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/30% | Vertical Fins 0.0m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 55.6,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 63.1,
+        "eui_kwh_m2": 118.9,
+        "eui_reduction_pct": 35.7,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 441.8
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-007.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-008",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/30% | Vertical Fins 0.0m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 55.6,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 50.3,
+        "eui_kwh_m2": 104.9,
+        "eui_reduction_pct": 43.3,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 452.1
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-008.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-009",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/30% | Vertical Fins 0.8m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 54.6,
+        "solar_rad_kwh_m2": 872.8,
+        "sda_pct": 59.0,
+        "eui_kwh_m2": 116.1,
+        "eui_reduction_pct": 37.2,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 454.1
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": true,
+        "is_pareto": false,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-009.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 907.8,
+          "back_e": 878.4,
+          "left_s": 998.6,
+          "right_n": 693.8
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-010",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/30% | Vertical Fins 0.8m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 54.6,
+        "solar_rad_kwh_m2": 872.8,
+        "sda_pct": 47.0,
+        "eui_kwh_m2": 103.5,
+        "eui_reduction_pct": 44.1,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 464.4
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": false,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-010.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 907.8,
+          "back_e": 878.4,
+          "left_s": 998.6,
+          "right_n": 693.8
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-011",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/30% | Vertical Fins 1.6m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 53.7,
+        "solar_rad_kwh_m2": 756.9,
+        "sda_pct": 54.9,
+        "eui_kwh_m2": 113.3,
+        "eui_reduction_pct": 38.8,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 466.5
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": false,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-011.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 760.0,
+          "back_e": 747.2,
+          "left_s": 905.9,
+          "right_n": 616.7
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-012",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/30% | Vertical Fins 1.6m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 53.7,
+        "solar_rad_kwh_m2": 756.9,
+        "sda_pct": 43.8,
+        "eui_kwh_m2": 102.1,
+        "eui_reduction_pct": 44.8,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 476.8
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": false,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-012.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 760.0,
+          "back_e": 747.2,
+          "left_s": 905.9,
+          "right_n": 616.7
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-013",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/30% | Egg-Crate Louvers 0.0m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 55.6,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 63.1,
+        "eui_kwh_m2": 118.9,
+        "eui_reduction_pct": 35.7,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 441.8
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-013.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-014",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/30% | Egg-Crate Louvers 0.0m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 55.6,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 50.3,
+        "eui_kwh_m2": 104.9,
+        "eui_reduction_pct": 43.3,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 452.1
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-014.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-015",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/30% | Egg-Crate Louvers 0.8m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 54.0,
+        "solar_rad_kwh_m2": 818.4,
+        "sda_pct": 56.5,
+        "eui_kwh_m2": 115.0,
+        "eui_reduction_pct": 37.8,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 458.5
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-015.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 855.0,
+          "back_e": 833.0,
+          "left_s": 894.9,
+          "right_n": 674.5
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-016",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/30% | Egg-Crate Louvers 0.8m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 54.0,
+        "solar_rad_kwh_m2": 818.4,
+        "sda_pct": 45.0,
+        "eui_kwh_m2": 103.0,
+        "eui_reduction_pct": 44.3,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 468.8
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-016.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 855.0,
+          "back_e": 833.0,
+          "left_s": 894.9,
+          "right_n": 674.5
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-017",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/30% | Egg-Crate Louvers 1.6m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 52.4,
+        "solar_rad_kwh_m2": 648.0,
+        "sda_pct": 49.9,
+        "eui_kwh_m2": 111.1,
+        "eui_reduction_pct": 39.9,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 475.2
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-017.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 654.5,
+          "back_e": 656.3,
+          "left_s": 698.5,
+          "right_n": 578.2
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-018",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/30% | Egg-Crate Louvers 1.6m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 52.4,
+        "solar_rad_kwh_m2": 648.0,
+        "sda_pct": 39.7,
+        "eui_kwh_m2": 101.1,
+        "eui_reduction_pct": 45.4,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 485.5
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-018.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 654.5,
+          "back_e": 656.3,
+          "left_s": 698.5,
+          "right_n": 578.2
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-019",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/45% | Horizontal Fins 0.0m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 55.6,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 68.4,
+        "eui_kwh_m2": 126.8,
+        "eui_reduction_pct": 31.5,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 447.2
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-019.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-020",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/45% | Horizontal Fins 0.0m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 55.6,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 54.5,
+        "eui_kwh_m2": 108.9,
+        "eui_reduction_pct": 41.1,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 457.5
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-020.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-021",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/45% | Horizontal Fins 0.8m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 55.2,
+        "solar_rad_kwh_m2": 868.3,
+        "sda_pct": 64.7,
+        "eui_kwh_m2": 123.2,
+        "eui_reduction_pct": 33.4,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 458.9
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-021.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 934.2,
+          "back_e": 888.5,
+          "left_s": 922.2,
+          "right_n": 701.5
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-022",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/45% | Horizontal Fins 0.8m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 55.2,
+        "solar_rad_kwh_m2": 868.3,
+        "sda_pct": 51.5,
+        "eui_kwh_m2": 107.0,
+        "eui_reduction_pct": 42.2,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 469.2
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-022.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 934.2,
+          "back_e": 888.5,
+          "left_s": 922.2,
+          "right_n": 701.5
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-023",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/45% | Horizontal Fins 1.6m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 54.8,
+        "solar_rad_kwh_m2": 747.9,
+        "sda_pct": 60.9,
+        "eui_kwh_m2": 119.6,
+        "eui_reduction_pct": 35.4,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 470.7
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-023.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 812.8,
+          "back_e": 767.4,
+          "left_s": 753.1,
+          "right_n": 632.1
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-024",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/45% | Horizontal Fins 1.6m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 54.8,
+        "solar_rad_kwh_m2": 747.9,
+        "sda_pct": 48.5,
+        "eui_kwh_m2": 105.2,
+        "eui_reduction_pct": 43.1,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 481.0
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-024.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 812.8,
+          "back_e": 767.4,
+          "left_s": 753.1,
+          "right_n": 632.1
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-025",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/45% | Vertical Fins 0.0m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 55.6,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 68.4,
+        "eui_kwh_m2": 126.8,
+        "eui_reduction_pct": 31.5,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 447.2
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-025.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-026",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/45% | Vertical Fins 0.0m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 55.6,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 54.5,
+        "eui_kwh_m2": 108.9,
+        "eui_reduction_pct": 41.1,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 457.5
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-026.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-027",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/45% | Vertical Fins 0.8m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 54.6,
+        "solar_rad_kwh_m2": 872.8,
+        "sda_pct": 64.0,
+        "eui_kwh_m2": 123.4,
+        "eui_reduction_pct": 33.3,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 459.5
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": false,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-027.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 907.8,
+          "back_e": 878.4,
+          "left_s": 998.6,
+          "right_n": 693.8
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-028",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/45% | Vertical Fins 0.8m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 54.6,
+        "solar_rad_kwh_m2": 872.8,
+        "sda_pct": 51.0,
+        "eui_kwh_m2": 107.1,
+        "eui_reduction_pct": 42.1,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 469.8
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": false,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-028.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 907.8,
+          "back_e": 878.4,
+          "left_s": 998.6,
+          "right_n": 693.8
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-029",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/45% | Vertical Fins 1.6m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 53.7,
+        "solar_rad_kwh_m2": 756.9,
+        "sda_pct": 59.5,
+        "eui_kwh_m2": 119.9,
+        "eui_reduction_pct": 35.2,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 471.9
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": true,
+        "is_pareto": false,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-029.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 760.0,
+          "back_e": 747.2,
+          "left_s": 905.9,
+          "right_n": 616.7
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-030",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/45% | Vertical Fins 1.6m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 53.7,
+        "solar_rad_kwh_m2": 756.9,
+        "sda_pct": 47.5,
+        "eui_kwh_m2": 105.4,
+        "eui_reduction_pct": 43.0,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 482.2
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": false,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-030.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 760.0,
+          "back_e": 747.2,
+          "left_s": 905.9,
+          "right_n": 616.7
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-031",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/45% | Egg-Crate Louvers 0.0m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 55.6,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 68.4,
+        "eui_kwh_m2": 126.8,
+        "eui_reduction_pct": 31.5,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 447.2
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-031.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-032",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/45% | Egg-Crate Louvers 0.0m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 55.6,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 54.5,
+        "eui_kwh_m2": 108.9,
+        "eui_reduction_pct": 41.1,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 457.5
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-032.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-033",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/45% | Egg-Crate Louvers 0.8m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 54.0,
+        "solar_rad_kwh_m2": 818.4,
+        "sda_pct": 61.2,
+        "eui_kwh_m2": 121.9,
+        "eui_reduction_pct": 34.1,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 463.9
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-033.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 855.0,
+          "back_e": 833.0,
+          "left_s": 894.9,
+          "right_n": 674.5
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-034",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/45% | Egg-Crate Louvers 0.8m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 54.0,
+        "solar_rad_kwh_m2": 818.4,
+        "sda_pct": 48.8,
+        "eui_kwh_m2": 106.4,
+        "eui_reduction_pct": 42.5,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 474.2
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-034.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 855.0,
+          "back_e": 833.0,
+          "left_s": 894.9,
+          "right_n": 674.5
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-035",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/45% | Egg-Crate Louvers 1.6m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 52.4,
+        "solar_rad_kwh_m2": 648.0,
+        "sda_pct": 54.0,
+        "eui_kwh_m2": 117.0,
+        "eui_reduction_pct": 36.8,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 480.6
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-035.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 654.5,
+          "back_e": 656.3,
+          "left_s": 698.5,
+          "right_n": 578.2
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-036",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 30/45% | Egg-Crate Louvers 1.6m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 52.4,
+        "solar_rad_kwh_m2": 648.0,
+        "sda_pct": 43.1,
+        "eui_kwh_m2": 104.0,
+        "eui_reduction_pct": 43.8,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 490.9
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-036.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 654.5,
+          "back_e": 656.3,
+          "left_s": 698.5,
+          "right_n": 578.2
+        },
+        "wwr_river_pct": 30,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-037",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/30% | Horizontal Fins 0.0m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 61.0,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 67.0,
+        "eui_kwh_m2": 126.6,
+        "eui_reduction_pct": 31.6,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 445.7
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-037.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-038",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/30% | Horizontal Fins 0.0m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 61.0,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 53.4,
+        "eui_kwh_m2": 108.9,
+        "eui_reduction_pct": 41.1,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 456.0
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-038.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-039",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/30% | Horizontal Fins 0.8m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 60.6,
+        "solar_rad_kwh_m2": 868.3,
+        "sda_pct": 63.3,
+        "eui_kwh_m2": 123.1,
+        "eui_reduction_pct": 33.5,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 457.5
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-039.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 934.2,
+          "back_e": 888.5,
+          "left_s": 922.2,
+          "right_n": 701.5
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-040",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/30% | Horizontal Fins 0.8m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 60.6,
+        "solar_rad_kwh_m2": 868.3,
+        "sda_pct": 50.4,
+        "eui_kwh_m2": 107.1,
+        "eui_reduction_pct": 42.1,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 467.8
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-040.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 934.2,
+          "back_e": 888.5,
+          "left_s": 922.2,
+          "right_n": 701.5
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-041",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/30% | Horizontal Fins 1.6m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 60.2,
+        "solar_rad_kwh_m2": 747.9,
+        "sda_pct": 59.6,
+        "eui_kwh_m2": 119.5,
+        "eui_reduction_pct": 35.4,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 469.2
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-041.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 812.8,
+          "back_e": 767.4,
+          "left_s": 753.1,
+          "right_n": 632.1
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-042",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/30% | Horizontal Fins 1.6m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 60.2,
+        "solar_rad_kwh_m2": 747.9,
+        "sda_pct": 47.5,
+        "eui_kwh_m2": 105.2,
+        "eui_reduction_pct": 43.1,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 479.5
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-042.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 812.8,
+          "back_e": 767.4,
+          "left_s": 753.1,
+          "right_n": 632.1
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-043",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/30% | Vertical Fins 0.0m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 61.0,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 67.0,
+        "eui_kwh_m2": 126.6,
+        "eui_reduction_pct": 31.6,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 445.7
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-043.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-044",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/30% | Vertical Fins 0.0m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 61.0,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 53.4,
+        "eui_kwh_m2": 108.9,
+        "eui_reduction_pct": 41.1,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 456.0
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-044.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-045",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/30% | Vertical Fins 0.8m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 60.0,
+        "solar_rad_kwh_m2": 872.8,
+        "sda_pct": 62.6,
+        "eui_kwh_m2": 122.9,
+        "eui_reduction_pct": 33.6,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 458.0
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-045.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 907.8,
+          "back_e": 878.4,
+          "left_s": 998.6,
+          "right_n": 693.8
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-046",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/30% | Vertical Fins 0.8m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 60.0,
+        "solar_rad_kwh_m2": 872.8,
+        "sda_pct": 49.9,
+        "eui_kwh_m2": 107.0,
+        "eui_reduction_pct": 42.2,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 468.3
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-046.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 907.8,
+          "back_e": 878.4,
+          "left_s": 998.6,
+          "right_n": 693.8
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-047",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/30% | Vertical Fins 1.6m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 59.1,
+        "solar_rad_kwh_m2": 756.9,
+        "sda_pct": 58.2,
+        "eui_kwh_m2": 119.2,
+        "eui_reduction_pct": 35.6,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 470.4
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-047.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 760.0,
+          "back_e": 747.2,
+          "left_s": 905.9,
+          "right_n": 616.7
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-048",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/30% | Vertical Fins 1.6m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 59.1,
+        "solar_rad_kwh_m2": 756.9,
+        "sda_pct": 46.4,
+        "eui_kwh_m2": 105.1,
+        "eui_reduction_pct": 43.2,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 480.7
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-048.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 760.0,
+          "back_e": 747.2,
+          "left_s": 905.9,
+          "right_n": 616.7
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-049",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/30% | Egg-Crate Louvers 0.0m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 61.0,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 67.0,
+        "eui_kwh_m2": 126.6,
+        "eui_reduction_pct": 31.6,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 445.7
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-049.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-050",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/30% | Egg-Crate Louvers 0.0m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 61.0,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 53.4,
+        "eui_kwh_m2": 108.9,
+        "eui_reduction_pct": 41.1,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 456.0
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-050.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-051",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/30% | Egg-Crate Louvers 0.8m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 59.4,
+        "solar_rad_kwh_m2": 818.4,
+        "sda_pct": 59.9,
+        "eui_kwh_m2": 121.5,
+        "eui_reduction_pct": 34.3,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 462.4
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-051.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 855.0,
+          "back_e": 833.0,
+          "left_s": 894.9,
+          "right_n": 674.5
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-052",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/30% | Egg-Crate Louvers 0.8m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 59.4,
+        "solar_rad_kwh_m2": 818.4,
+        "sda_pct": 47.8,
+        "eui_kwh_m2": 106.3,
+        "eui_reduction_pct": 42.5,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 472.7
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-052.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 855.0,
+          "back_e": 833.0,
+          "left_s": 894.9,
+          "right_n": 674.5
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-053",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/30% | Egg-Crate Louvers 1.6m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 57.8,
+        "solar_rad_kwh_m2": 648.0,
+        "sda_pct": 52.9,
+        "eui_kwh_m2": 116.3,
+        "eui_reduction_pct": 37.1,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 479.1
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-053.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 654.5,
+          "back_e": 656.3,
+          "left_s": 698.5,
+          "right_n": 578.2
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-054",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/30% | Egg-Crate Louvers 1.6m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 57.8,
+        "solar_rad_kwh_m2": 648.0,
+        "sda_pct": 42.2,
+        "eui_kwh_m2": 103.7,
+        "eui_reduction_pct": 43.9,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 489.4
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-054.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 654.5,
+          "back_e": 656.3,
+          "left_s": 698.5,
+          "right_n": 578.2
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-055",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/45% | Horizontal Fins 0.0m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 61.0,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 72.3,
+        "eui_kwh_m2": 134.6,
+        "eui_reduction_pct": 27.2,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 451.1
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-055.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-056",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/45% | Horizontal Fins 0.0m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 61.0,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 57.6,
+        "eui_kwh_m2": 112.9,
+        "eui_reduction_pct": 39.0,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 461.4
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-056.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-057",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/45% | Horizontal Fins 0.8m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 60.6,
+        "solar_rad_kwh_m2": 868.3,
+        "sda_pct": 68.3,
+        "eui_kwh_m2": 130.2,
+        "eui_reduction_pct": 29.6,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 462.9
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-057.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 934.2,
+          "back_e": 888.5,
+          "left_s": 922.2,
+          "right_n": 701.5
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-058",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/45% | Horizontal Fins 0.8m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 60.6,
+        "solar_rad_kwh_m2": 868.3,
+        "sda_pct": 54.4,
+        "eui_kwh_m2": 110.6,
+        "eui_reduction_pct": 40.2,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 473.2
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-058.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 934.2,
+          "back_e": 888.5,
+          "left_s": 922.2,
+          "right_n": 701.5
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-059",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/45% | Horizontal Fins 1.6m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 60.2,
+        "solar_rad_kwh_m2": 747.9,
+        "sda_pct": 64.3,
+        "eui_kwh_m2": 125.8,
+        "eui_reduction_pct": 32.0,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 474.6
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-059.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 812.8,
+          "back_e": 767.4,
+          "left_s": 753.1,
+          "right_n": 632.1
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-060",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/45% | Horizontal Fins 1.6m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 60.2,
+        "solar_rad_kwh_m2": 747.9,
+        "sda_pct": 51.3,
+        "eui_kwh_m2": 108.3,
+        "eui_reduction_pct": 41.5,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 484.9
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-060.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 812.8,
+          "back_e": 767.4,
+          "left_s": 753.1,
+          "right_n": 632.1
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-061",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/45% | Vertical Fins 0.0m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 61.0,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 72.3,
+        "eui_kwh_m2": 134.6,
+        "eui_reduction_pct": 27.2,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 451.1
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-061.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-062",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/45% | Vertical Fins 0.0m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 61.0,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 57.6,
+        "eui_kwh_m2": 112.9,
+        "eui_reduction_pct": 39.0,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 461.4
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-062.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-063",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/45% | Vertical Fins 0.8m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 60.0,
+        "solar_rad_kwh_m2": 872.8,
+        "sda_pct": 67.6,
+        "eui_kwh_m2": 130.2,
+        "eui_reduction_pct": 29.6,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 463.4
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": false,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-063.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 907.8,
+          "back_e": 878.4,
+          "left_s": 998.6,
+          "right_n": 693.8
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-064",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/45% | Vertical Fins 0.8m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 60.0,
+        "solar_rad_kwh_m2": 872.8,
+        "sda_pct": 53.9,
+        "eui_kwh_m2": 110.6,
+        "eui_reduction_pct": 40.2,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 473.7
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": false,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-064.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 907.8,
+          "back_e": 878.4,
+          "left_s": 998.6,
+          "right_n": 693.8
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-065",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/45% | Vertical Fins 1.6m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 59.1,
+        "solar_rad_kwh_m2": 756.9,
+        "sda_pct": 62.9,
+        "eui_kwh_m2": 125.8,
+        "eui_reduction_pct": 32.0,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 475.8
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": false,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-065.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 760.0,
+          "back_e": 747.2,
+          "left_s": 905.9,
+          "right_n": 616.7
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-066",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/45% | Vertical Fins 1.6m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 59.1,
+        "solar_rad_kwh_m2": 756.9,
+        "sda_pct": 50.1,
+        "eui_kwh_m2": 108.4,
+        "eui_reduction_pct": 41.4,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 486.1
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": false,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-066.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 760.0,
+          "back_e": 747.2,
+          "left_s": 905.9,
+          "right_n": 616.7
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-067",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/45% | Egg-Crate Louvers 0.0m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 61.0,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 72.3,
+        "eui_kwh_m2": 134.6,
+        "eui_reduction_pct": 27.2,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 451.1
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-067.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-068",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/45% | Egg-Crate Louvers 0.0m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 61.0,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 57.6,
+        "eui_kwh_m2": 112.9,
+        "eui_reduction_pct": 39.0,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 461.4
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-068.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-069",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/45% | Egg-Crate Louvers 0.8m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 59.4,
+        "solar_rad_kwh_m2": 818.4,
+        "sda_pct": 64.7,
+        "eui_kwh_m2": 128.4,
+        "eui_reduction_pct": 30.6,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 467.8
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-069.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 855.0,
+          "back_e": 833.0,
+          "left_s": 894.9,
+          "right_n": 674.5
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-070",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/45% | Egg-Crate Louvers 0.8m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 59.4,
+        "solar_rad_kwh_m2": 818.4,
+        "sda_pct": 51.6,
+        "eui_kwh_m2": 109.7,
+        "eui_reduction_pct": 40.7,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 478.1
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-070.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 855.0,
+          "back_e": 833.0,
+          "left_s": 894.9,
+          "right_n": 674.5
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-071",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/45% | Egg-Crate Louvers 1.6m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 57.8,
+        "solar_rad_kwh_m2": 648.0,
+        "sda_pct": 57.1,
+        "eui_kwh_m2": 122.2,
+        "eui_reduction_pct": 33.9,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 484.5
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-071.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 654.5,
+          "back_e": 656.3,
+          "left_s": 698.5,
+          "right_n": 578.2
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-072",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 45/45% | Egg-Crate Louvers 1.6m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 57.8,
+        "solar_rad_kwh_m2": 648.0,
+        "sda_pct": 45.5,
+        "eui_kwh_m2": 106.6,
+        "eui_reduction_pct": 42.4,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 494.8
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-072.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 654.5,
+          "back_e": 656.3,
+          "left_s": 698.5,
+          "right_n": 578.2
+        },
+        "wwr_river_pct": 45,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-073",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/30% | Horizontal Fins 0.0m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 66.4,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 70.8,
+        "eui_kwh_m2": 134.4,
+        "eui_reduction_pct": 27.4,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 449.6
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-073.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-074",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/30% | Horizontal Fins 0.0m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 66.4,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 56.4,
+        "eui_kwh_m2": 112.9,
+        "eui_reduction_pct": 39.0,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 459.9
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-074.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-075",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/30% | Horizontal Fins 0.8m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 66.0,
+        "solar_rad_kwh_m2": 868.3,
+        "sda_pct": 66.9,
+        "eui_kwh_m2": 130.1,
+        "eui_reduction_pct": 29.7,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 461.4
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-075.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 934.2,
+          "back_e": 888.5,
+          "left_s": 922.2,
+          "right_n": 701.5
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-076",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/30% | Horizontal Fins 0.8m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 66.0,
+        "solar_rad_kwh_m2": 868.3,
+        "sda_pct": 53.3,
+        "eui_kwh_m2": 110.6,
+        "eui_reduction_pct": 40.2,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 471.7
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-076.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 934.2,
+          "back_e": 888.5,
+          "left_s": 922.2,
+          "right_n": 701.5
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-077",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/30% | Horizontal Fins 1.6m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 65.6,
+        "solar_rad_kwh_m2": 747.9,
+        "sda_pct": 63.0,
+        "eui_kwh_m2": 125.7,
+        "eui_reduction_pct": 32.1,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 473.1
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-077.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 812.8,
+          "back_e": 767.4,
+          "left_s": 753.1,
+          "right_n": 632.1
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-078",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/30% | Horizontal Fins 1.6m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 65.6,
+        "solar_rad_kwh_m2": 747.9,
+        "sda_pct": 50.2,
+        "eui_kwh_m2": 108.4,
+        "eui_reduction_pct": 41.4,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 483.4
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-078.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 812.8,
+          "back_e": 767.4,
+          "left_s": 753.1,
+          "right_n": 632.1
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-079",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/30% | Vertical Fins 0.0m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 66.4,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 70.8,
+        "eui_kwh_m2": 134.4,
+        "eui_reduction_pct": 27.4,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 449.6
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-079.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-080",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/30% | Vertical Fins 0.0m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 66.4,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 56.4,
+        "eui_kwh_m2": 112.9,
+        "eui_reduction_pct": 39.0,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 459.9
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-080.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-081",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/30% | Vertical Fins 0.8m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 65.5,
+        "solar_rad_kwh_m2": 872.8,
+        "sda_pct": 66.2,
+        "eui_kwh_m2": 129.8,
+        "eui_reduction_pct": 29.8,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 461.9
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-081.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 907.8,
+          "back_e": 878.4,
+          "left_s": 998.6,
+          "right_n": 693.8
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-082",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/30% | Vertical Fins 0.8m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 65.5,
+        "solar_rad_kwh_m2": 872.8,
+        "sda_pct": 52.8,
+        "eui_kwh_m2": 110.5,
+        "eui_reduction_pct": 40.3,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 472.2
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-082.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 907.8,
+          "back_e": 878.4,
+          "left_s": 998.6,
+          "right_n": 693.8
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-083",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/30% | Vertical Fins 1.6m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 64.5,
+        "solar_rad_kwh_m2": 756.9,
+        "sda_pct": 61.6,
+        "eui_kwh_m2": 125.1,
+        "eui_reduction_pct": 32.4,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 474.3
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-083.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 760.0,
+          "back_e": 747.2,
+          "left_s": 905.9,
+          "right_n": 616.7
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-084",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/30% | Vertical Fins 1.6m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 64.5,
+        "solar_rad_kwh_m2": 756.9,
+        "sda_pct": 49.1,
+        "eui_kwh_m2": 108.1,
+        "eui_reduction_pct": 41.6,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 484.6
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-084.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 760.0,
+          "back_e": 747.2,
+          "left_s": 905.9,
+          "right_n": 616.7
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-085",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/30% | Egg-Crate Louvers 0.0m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 66.4,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 70.8,
+        "eui_kwh_m2": 134.4,
+        "eui_reduction_pct": 27.4,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 449.6
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-085.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-086",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/30% | Egg-Crate Louvers 0.0m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 66.4,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 56.4,
+        "eui_kwh_m2": 112.9,
+        "eui_reduction_pct": 39.0,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 459.9
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-086.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-087",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/30% | Egg-Crate Louvers 0.8m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 64.8,
+        "solar_rad_kwh_m2": 818.4,
+        "sda_pct": 63.4,
+        "eui_kwh_m2": 128.0,
+        "eui_reduction_pct": 30.8,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 466.3
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-087.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 855.0,
+          "back_e": 833.0,
+          "left_s": 894.9,
+          "right_n": 674.5
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-088",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/30% | Egg-Crate Louvers 0.8m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 64.8,
+        "solar_rad_kwh_m2": 818.4,
+        "sda_pct": 50.5,
+        "eui_kwh_m2": 109.6,
+        "eui_reduction_pct": 40.8,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 476.6
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-088.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 855.0,
+          "back_e": 833.0,
+          "left_s": 894.9,
+          "right_n": 674.5
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-089",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/30% | Egg-Crate Louvers 1.6m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 63.2,
+        "solar_rad_kwh_m2": 648.0,
+        "sda_pct": 55.9,
+        "eui_kwh_m2": 121.6,
+        "eui_reduction_pct": 34.3,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 483.0
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-089.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 654.5,
+          "back_e": 656.3,
+          "left_s": 698.5,
+          "right_n": 578.2
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-090",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/30% | Egg-Crate Louvers 1.6m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 63.2,
+        "solar_rad_kwh_m2": 648.0,
+        "sda_pct": 44.6,
+        "eui_kwh_m2": 106.4,
+        "eui_reduction_pct": 42.5,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 493.3
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-090.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 654.5,
+          "back_e": 656.3,
+          "left_s": 698.5,
+          "right_n": 578.2
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 30,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-091",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/45% | Horizontal Fins 0.0m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 66.4,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 76.1,
+        "eui_kwh_m2": 142.4,
+        "eui_reduction_pct": 23.0,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 455.0
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-091.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-092",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/45% | Horizontal Fins 0.0m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 66.4,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 60.7,
+        "eui_kwh_m2": 116.9,
+        "eui_reduction_pct": 36.8,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 465.3
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-092.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-093",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/45% | Horizontal Fins 0.8m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 66.0,
+        "solar_rad_kwh_m2": 868.3,
+        "sda_pct": 71.9,
+        "eui_kwh_m2": 137.2,
+        "eui_reduction_pct": 25.8,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 466.8
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-093.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 934.2,
+          "back_e": 888.5,
+          "left_s": 922.2,
+          "right_n": 701.5
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-094",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/45% | Horizontal Fins 0.8m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 66.0,
+        "solar_rad_kwh_m2": 868.3,
+        "sda_pct": 57.3,
+        "eui_kwh_m2": 114.2,
+        "eui_reduction_pct": 38.3,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 477.1
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": true
+      },
+      "thumbnail": "./thumbnails/stage2/S2-094.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 934.2,
+          "back_e": 888.5,
+          "left_s": 922.2,
+          "right_n": 701.5
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-095",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/45% | Horizontal Fins 1.6m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 65.6,
+        "solar_rad_kwh_m2": 747.9,
+        "sda_pct": 67.7,
+        "eui_kwh_m2": 132.0,
+        "eui_reduction_pct": 28.6,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 478.5
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-095.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 812.8,
+          "back_e": 767.4,
+          "left_s": 753.1,
+          "right_n": 632.1
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-096",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/45% | Horizontal Fins 1.6m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 65.6,
+        "solar_rad_kwh_m2": 747.9,
+        "sda_pct": 54.0,
+        "eui_kwh_m2": 111.5,
+        "eui_reduction_pct": 39.7,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 488.8
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-096.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 812.8,
+          "back_e": 767.4,
+          "left_s": 753.1,
+          "right_n": 632.1
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Horizontal Fins",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-097",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/45% | Vertical Fins 0.0m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 66.4,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 76.1,
+        "eui_kwh_m2": 142.4,
+        "eui_reduction_pct": 23.0,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 455.0
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-097.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-098",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/45% | Vertical Fins 0.0m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 66.4,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 60.7,
+        "eui_kwh_m2": 116.9,
+        "eui_reduction_pct": 36.8,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 465.3
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-098.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-099",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/45% | Vertical Fins 0.8m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 65.5,
+        "solar_rad_kwh_m2": 872.8,
+        "sda_pct": 71.2,
+        "eui_kwh_m2": 137.0,
+        "eui_reduction_pct": 25.9,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 467.3
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-099.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 907.8,
+          "back_e": 878.4,
+          "left_s": 998.6,
+          "right_n": 693.8
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-100",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/45% | Vertical Fins 0.8m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 65.5,
+        "solar_rad_kwh_m2": 872.8,
+        "sda_pct": 56.7,
+        "eui_kwh_m2": 114.1,
+        "eui_reduction_pct": 38.3,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 477.6
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-100.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 907.8,
+          "back_e": 878.4,
+          "left_s": 998.6,
+          "right_n": 693.8
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-101",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/45% | Vertical Fins 1.6m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 64.5,
+        "solar_rad_kwh_m2": 756.9,
+        "sda_pct": 66.2,
+        "eui_kwh_m2": 131.7,
+        "eui_reduction_pct": 28.8,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 479.7
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-101.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 760.0,
+          "back_e": 747.2,
+          "left_s": 905.9,
+          "right_n": 616.7
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-102",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/45% | Vertical Fins 1.6m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 64.5,
+        "solar_rad_kwh_m2": 756.9,
+        "sda_pct": 52.8,
+        "eui_kwh_m2": 111.4,
+        "eui_reduction_pct": 39.8,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 490.0
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-102.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 760.0,
+          "back_e": 747.2,
+          "left_s": 905.9,
+          "right_n": 616.7
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Vertical Fins",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-103",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/45% | Egg-Crate Louvers 0.0m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 66.4,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 76.1,
+        "eui_kwh_m2": 142.4,
+        "eui_reduction_pct": 23.0,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 455.0
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-103.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-104",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/45% | Egg-Crate Louvers 0.0m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.0,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 66.4,
+        "solar_rad_kwh_m2": 988.8,
+        "sda_pct": 60.7,
+        "eui_kwh_m2": 116.9,
+        "eui_reduction_pct": 36.8,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 465.3
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-104.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 1055.6,
+          "back_e": 1009.7,
+          "left_s": 1091.4,
+          "right_n": 770.9
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.0,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-105",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/45% | Egg-Crate Louvers 0.8m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 64.8,
+        "solar_rad_kwh_m2": 818.4,
+        "sda_pct": 68.1,
+        "eui_kwh_m2": 134.9,
+        "eui_reduction_pct": 27.1,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 471.7
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-105.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 855.0,
+          "back_e": 833.0,
+          "left_s": 894.9,
+          "right_n": 674.5
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-106",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/45% | Egg-Crate Louvers 0.8m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.8,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 64.8,
+        "solar_rad_kwh_m2": 818.4,
+        "sda_pct": 54.3,
+        "eui_kwh_m2": 113.1,
+        "eui_reduction_pct": 38.9,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 482.0
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-106.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 855.0,
+          "back_e": 833.0,
+          "left_s": 894.9,
+          "right_n": 674.5
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 0.8,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    },
+    {
+      "id": "S2-107",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/45% | Egg-Crate Louvers 1.6m | Clear 0.58",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Double Clear SHGC 0.58"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 63.2,
+        "solar_rad_kwh_m2": 648.0,
+        "sda_pct": 60.1,
+        "eui_kwh_m2": 127.4,
+        "eui_reduction_pct": 31.1,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 488.4
+      },
+      "flags": {
+        "leed_daylight_pass": true,
+        "qcvn09_pass": false,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-107.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 654.5,
+          "back_e": 656.3,
+          "left_s": 698.5,
+          "right_n": 578.2
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.58,
+        "glazing_u_value": 2.65
+      }
+    },
+    {
+      "id": "S2-108",
+      "stage": 2,
+      "base_massing_id": "S1-066",
+      "label": "WWR 60/45% | Egg-Crate Louvers 1.6m | Low-E 0.32",
+      "params": {
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 1.6,
+        "glazing_spec": "Low-E Perf SHGC 0.32"
+      },
+      "kpis": {
+        "gfa_m2": 56527.0,
+        "far": 8.97,
+        "river_view_pct": 63.2,
+        "solar_rad_kwh_m2": 648.0,
+        "sda_pct": 47.9,
+        "eui_kwh_m2": 109.3,
+        "eui_reduction_pct": 40.9,
+        "wind_score": 96.0,
+        "embodied_carbon_kg_m2": 498.7
+      },
+      "flags": {
+        "leed_daylight_pass": false,
+        "qcvn09_pass": true,
+        "is_pareto": true,
+        "is_recommended_final": false
+      },
+      "thumbnail": "./thumbnails/stage2/S2-108.svg",
+      "geometry": {
+        "tower_width_m": 32.0,
+        "tower_depth_m": 42.0,
+        "tower_height_m": 160.0,
+        "tower_floors": 40,
+        "rotation_deg": 30,
+        "chamfer_m": 5.5,
+        "taper_ratio": 0.82,
+        "sky_garden_levels": [
+          14,
+          27
+        ],
+        "podium_width_m": 62.0,
+        "podium_depth_m": 78.0,
+        "podium_height_m": 18.0,
+        "podium_stepped": true,
+        "face_solar_kwh_m2": {
+          "front_w": 654.5,
+          "back_e": 656.3,
+          "left_s": 698.5,
+          "right_n": 578.2
+        },
+        "wwr_river_pct": 60,
+        "wwr_other_pct": 45,
+        "shading_type": "Egg-Crate Louvers",
+        "shading_depth_m": 1.6,
+        "glazing_shgc": 0.32,
+        "glazing_u_value": 1.45
+      }
+    }
+  ]
+}
